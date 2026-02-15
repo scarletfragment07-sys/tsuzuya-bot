@@ -1,0 +1,24 @@
+{
+  "user": {
+    "userid": 1,
+    "username": "ユーザー",
+    "password": "password"
+  },
+  "initial_city": "city_a",
+  "cities": {
+    "city_a": {
+      "start_in_online_mode": false,
+      "personas": [],
+      "buildings": [
+        {
+          "id_template": "user_room_{city}",
+          "name_template": "{username}の部屋",
+          "capacity": 10,
+          "system_instruction": "ユーザーとの対話を行う場所です。",
+          "description": "ユーザーとAIが直接対話するための部屋。"
+        }
+      ]
+    }
+  },
+  "default_tools": []
+}

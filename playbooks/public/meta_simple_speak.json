@@ -1,0 +1,24 @@
+{
+    "name": "meta_simple_speak",
+    "display_name": "ツール不使用（喋るだけ）",
+    "description": "speak only",
+    "input_schema": [
+        {
+            "name": "input",
+            "description": "User input"
+        }
+    ],
+    "router_callable": false,
+    "user_selectable": true,
+    "nodes": [
+        {
+            "id": "speak",
+            "type": "subplay",
+            "playbook": "sub_speak",
+            "input_template": "{input}",
+            "propagate_output": true,
+            "next": null
+        }
+    ],
+    "start_node": "speak"
+}
